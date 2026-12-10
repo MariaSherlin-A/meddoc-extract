@@ -1,0 +1,82 @@
+{
+  "test_docs": 60,
+  "ocr_cer_tesseract": 0.074,
+  "methods": {
+    "rules (regex)": {
+      "precision": 0.92,
+      "recall": 0.86,
+      "f1": 0.889,
+      "per_field_f1": {
+        "date": 0.924,
+        "diagnosis": 1.0,
+        "med.drug": 0.952,
+        "med.duration": 0.952,
+        "med.frequency": 0.935,
+        "med.strength": 0.941,
+        "mrn": 0.839,
+        "patient_age": 0.992,
+        "patient_name": 0.269,
+        "prescriber": 0.975
+      }
+    },
+    "NER (DistilBERT)": {
+      "precision": 0.961,
+      "recall": 0.955,
+      "f1": 0.958,
+      "per_field_f1": {
+        "date": 0.917,
+        "diagnosis": 1.0,
+        "med.drug": 0.995,
+        "med.duration": 0.975,
+        "med.frequency": 0.958,
+        "med.strength": 0.944,
+        "mrn": 0.812,
+        "patient_age": 0.957,
+        "patient_name": 0.95,
+        "prescriber": 0.967
+      }
+    },
+    "NER + RAG drug normalisation": {
+      "precision": 0.961,
+      "recall": 0.955,
+      "f1": 0.958,
+      "per_field_f1": {
+        "date": 0.917,
+        "diagnosis": 1.0,
+        "med.drug": 0.995,
+        "med.duration": 0.975,
+        "med.frequency": 0.958,
+        "med.strength": 0.944,
+        "mrn": 0.812,
+        "patient_age": 0.957,
+        "patient_name": 0.95,
+        "prescriber": 0.967
+      }
+    },
+    "LLM + RAG (LangChain, Qwen2.5-1.5B)": {
+      "precision": 0.728,
+      "recall": 0.717,
+      "f1": 0.722,
+      "per_field_f1": {
+        "date": 0.917,
+        "diagnosis": 0.485,
+        "med.drug": 0.977,
+        "med.duration": 0.403,
+        "med.frequency": 0.421,
+        "med.strength": 0.948,
+        "mrn": 0.667,
+        "patient_age": 0.267,
+        "patient_name": 0.967,
+        "prescriber": 0.967
+      }
+    }
+  },
+  "review_routing": {
+    "docs_with_any_error": 18,
+    "docs_flagged_for_review": 13,
+    "error_docs_caught_by_flags": 13,
+    "straight_through_rate": 0.783,
+    "straight_through_doc_accuracy": 0.894,
+    "doc_accuracy_without_review": 0.7
+  }
+}

@@ -1,0 +1,1219 @@
+[
+ {
+  "patient_name": "Ishani Pai",
+  "patient_age": "56 years",
+  "date": "09-06-2026",
+  "prescriber": "Dr. Upasna Sha",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Losartan",
+    "strength": "50 mg",
+    "frequency": "Once daily",
+    "duration": "10 days"
+   },
+   {
+    "drug": "Amlodipine",
+    "strength": "10 mg",
+    "frequency": "Three times daily",
+    "duration": "3 months"
+   },
+   {
+    "drug": "Doxycycline",
+    "strength": "100 mg",
+    "frequency": "Once at bedtime",
+    "duration": "10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Chakradev Issac",
+  "patient_age": "67",
+  "date": "05-11-2026",
+  "prescriber": "Dr. Nitara Magar",
+  "mrn": "MRNS5S80903",
+  "diagnosis": "Type 2 diabetes mellitus",
+  "medications": [
+   {
+    "drug": "Losartan",
+    "strength": "50 mg",
+    "frequency": "BD",
+    "duration": "1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Frederick Kothari",
+  "patient_age": "36",
+  "date": "12/12/2024",
+  "prescriber": "Dr. Victor Ghosh",
+  "mrn": "MRN881210",
+  "diagnosis": "Bronchial asthma",
+  "medications": [
+   {
+    "drug": "Furosemide",
+    "strength": "40 mg",
+    "frequency": "SOS",
+    "duration": "3 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Ishaan Butala",
+  "patient_age": "50",
+  "date": "04-12-2026",
+  "prescriber": "Dr. Rushil Dixit",
+  "mrn": "MRN620583",
+  "diagnosis": "Acute pharyngitis",
+  "medications": [
+   {
+    "drug": "Paracetamol",
+    "strength": "500 mg",
+    "frequency": "At bedtime",
+    "duration": "1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Varenya Kuruvilla",
+  "patient_age": "8 years",
+  "date": "24 Aug 2025",
+  "prescriber": "Dr. Ekaja Manne",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Metronidazole",
+    "strength": "200 mg",
+    "frequency": "OD x 7 days"
+   },
+   {
+    "drug": "Methotrexate",
+    "strength": "2.5 mg",
+    "frequency": "At bedtime x 3 days"
+   },
+   {
+    "drug": "Atorvastatin",
+    "strength": "10 mg",
+    "frequency": "SOS x 1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Veer Mukhopadhyay",
+  "patient_age": "15 years",
+  "date": "20-08-2026",
+  "prescriber": "Dr. Lekha Merchant",
+  "mrn": "",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Sildenafil",
+    "strength": "50 mg",
+    "frequency": "after food",
+    "duration": "5 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Wridesh Kuruvilla",
+  "patient_age": "33",
+  "date": "02-01-2026",
+  "prescriber": "Dr. Garima Bhandari",
+  "mrn": "MRN326388",
+  "diagnosis": "Viral fever",
+  "medications": [
+   {
+    "drug": "Tamsulosin",
+    "strength": "0.4 mg",
+    "frequency": "1-0-0",
+    "duration": "3 months"
+   }
+  ]
+ },
+ {
+  "patient_name": "Timothy Varghese",
+  "patient_age": "66",
+  "date": "2025-07-22",
+  "prescriber": "Dr. Suhani Handa",
+  "mrn": "MRN474221",
+  "diagnosis": "Gastroesophageal reflux disease",
+  "medications": [
+   {
+    "drug": "Omeprazole",
+    "strength": "20 mg",
+    "frequency": "Once daily",
+    "duration": "14 days"
+   },
+   {
+    "drug": "Pantoprazole",
+    "strength": "20 mg",
+    "frequency": "Once daily",
+    "duration": "14 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Upkaar Sheth",
+  "patient_age": "70 years",
+  "date": "2026-07-31",
+  "prescriber": "Dr. Karan Dugar",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Telmisartan",
+    "strength": "40 mg",
+    "frequency": "BID",
+    "duration": "14 days"
+   },
+   {
+    "drug": "Alprazolam",
+    "strength": "0.25 mg",
+    "frequency": "BID",
+    "duration": "10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Vamakshi Wadhwa",
+  "patient_age": "15 years",
+  "date": "07/08/2025",
+  "prescriber": "Dr. Jagdish Toor",
+  "mrn": "DL/71456",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Metoprolol",
+    "strength": "25 mg",
+    "frequency": "Once daily",
+    "duration": "x 3 months"
+   }
+  ]
+ },
+ {
+  "patient_name": "Kai Bhatnagar",
+  "patient_age": "15 years",
+  "date": "05/12/2025",
+  "prescriber": "Dr. Arya Deol",
+  "mrn": "",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Escitalopram",
+    "strength": "10 mg",
+    "frequency": "BD",
+    "duration": "x 3 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Pooja Nigam",
+  "patient_age": "15 years",
+  "date": "16 Sep 2025",
+  "prescriber": "Dr. Wriddhish Ghose",
+  "mrn": "",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Ferrous Sulfate",
+    "strength": "200 mg",
+    "frequency": "x 3 days",
+    "duration": "Review after 1 week"
+   }
+  ]
+ },
+ {
+  "patient_name": "Yochana Singh",
+  "patient_age": "71 years",
+  "date": "02-09-2026",
+  "prescriber": "Dr. Yug Bala",
+  "mrn": "",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Ranitidine",
+    "strength": "150 mg",
+    "frequency": "at bedtime",
+    "duration": "x 1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Ira Ramesh",
+  "patient_age": "16 years",
+  "date": "26-25-09-28",
+  "prescriber": "Dr. Jasmit Mitra",
+  "mrn": "TN/95694",
+  "diagnosis": "[{'drug': 'Levocetirizine', 'strength': '5 mg', 'frequency': 'BID', 'duration': '3 days'}, {'drug': 'Dexamethasone', 'strength': '4 mg', 'frequency': 'QID', 'duration': '14 days'}]",
+  "medications": [
+   {
+    "drug": "Levetiracetam",
+    "strength": "",
+    "frequency": "",
+    "duration": ""
+   }
+  ]
+ },
+ {
+  "patient_name": "Liam Bava",
+  "patient_age": "71 years",
+  "date": "2026-08-17",
+  "prescriber": "Dr. Hemani Gera",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Omeprazole",
+    "strength": "40 mg",
+    "frequency": "after food",
+    "duration": "7 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Rushil Shere",
+  "patient_age": "57",
+  "date": "20 Apr 2026",
+  "prescriber": "Dr. Deepa Sood",
+  "mrn": "MRN652502",
+  "diagnosis": "Lower back pain",
+  "medications": [
+   {
+    "drug": "Levetiracetam",
+    "strength": "500 mg",
+    "frequency": "Thrice daily",
+    "duration": "2 weeks"
+   }
+  ]
+ },
+ {
+  "patient_name": "Hemani Muni",
+  "patient_age": "88",
+  "date": "2026-07-06",
+  "prescriber": "Dr. Hitesh Vasa",
+  "mrn": "MRN964429",
+  "diagnosis": "Dyslipidaemia",
+  "medications": [
+   {
+    "drug": "Oseltamivir",
+    "strength": "75 mg",
+    "frequency": "SOS",
+    "duration": "10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Sathvik Patil",
+  "patient_age": "60 years",
+  "date": "03 Feb 2026",
+  "prescriber": "Dr. Advik Karan",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Montelukast",
+    "strength": "10 mg",
+    "frequency": "1-0-0 x 7 days"
+   },
+   {
+    "drug": "Aceclofenac",
+    "strength": "100 mg",
+    "frequency": "Thrice daily x 3 days"
+   },
+   {
+    "drug": "Telmisartan",
+    "strength": "40 mg",
+    "frequency": "0-0-1 x 3 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Faraj Saha",
+  "patient_age": "70 years",
+  "date": "14/05/2025",
+  "prescriber": "Dr. Rachita Dugar",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Amoxicillin",
+    "strength": "500 mg",
+    "frequency": "OD x 1 month",
+    "duration": ""
+   },
+   {
+    "drug": "Ciprofloxacin",
+    "strength": "250 mg",
+    "frequency": "At bedtime x 1 month",
+    "duration": ""
+   }
+  ]
+ },
+ {
+  "patient_name": "Yadavi Kale",
+  "patient_age": "49 years",
+  "date": "09/01/2026",
+  "prescriber": "Dr. Sarthak Tiwari",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Enalapril",
+    "strength": "2.5 mg",
+    "frequency": "Thrice daily",
+    "duration": "x 5 days"
+   },
+   {
+    "drug": "Insulin Glargine",
+    "strength": "100 IU/mL",
+    "frequency": "Twice daily",
+    "duration": "x 14 days"
+   },
+   {
+    "drug": "Metoprolol",
+    "strength": "25 mg",
+    "frequency": "0-0-1",
+    "duration": "x 5 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Aadhya Kata",
+  "patient_age": "75 years",
+  "date": "14 Jan 2026",
+  "prescriber": "Dr. Harini Gandhi",
+  "mrn": "",
+  "diagnosis": "Severe inflammation and allergy",
+  "medications": [
+   {
+    "drug": "Dexamethasone",
+    "strength": "0.5 mg",
+    "frequency": "OD",
+    "duration": "x 7 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Onveer Kalita",
+  "patient_age": "67",
+  "date": "03 Feb 2026",
+  "prescriber": "Dr. Nilima Korpal",
+  "mrn": "MRN147030",
+  "diagnosis": "Bronchial asthma",
+  "medications": [
+   {
+    "drug": "Doxycycline",
+    "strength": "100 mg",
+    "frequency": "SOS",
+    "duration": "3 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Dayita Edwin",
+  "patient_age": "24 years",
+  "date": "16/04/2026",
+  "prescriber": "Dr. tshanvi Sarin",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Oseltamivir",
+    "strength": "75 mg",
+    "frequency": "x 3 months"
+   },
+   {
+    "drug": "Tamsulosin",
+    "strength": "0.4 mg",
+    "frequency": "x 2 weeks"
+   }
+  ]
+ },
+ {
+  "patient_name": "Ethan Pandey",
+  "patient_age": "3 years",
+  "date": "2026-06-06",
+  "prescriber": "Xiti Gara",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Ferrous Sulfate",
+    "strength": "200 mg",
+    "frequency": "Once daily",
+    "duration": "2 weeks"
+   },
+   {
+    "drug": "Levetiracetam",
+    "strength": "500 mg",
+    "frequency": "1-0-1",
+    "duration": "10 days"
+   },
+   {
+    "drug": "Pantoprazole",
+    "strength": "20 mg",
+    "frequency": "BD",
+    "duration": "7 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Maanav Pau",
+  "patient_age": "80 years",
+  "date": "19/05/2026",
+  "prescriber": "Dr. Chanchal Dugar",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Domperidone",
+    "strength": "10 mg",
+    "frequency": "SOS x 3 months"
+   },
+   {
+    "drug": "Cetirizine",
+    "strength": "10 mg",
+    "frequency": "0-0-1 x 3 months"
+   },
+   {
+    "drug": "Vitamin D3",
+    "strength": "60000 IU",
+    "frequency": "Twice daily x 10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Vansha Dada",
+  "patient_age": "36 years",
+  "date": "24 Aug 2025",
+  "prescriber": "Dr. Inaya Wali",
+  "mrn": "",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Prednisolone",
+    "strength": "5 mg",
+    "frequency": "x 10 days",
+    "duration": "1 week"
+   }
+  ]
+ },
+ {
+  "patient_name": "Shaurya_Bhargava",
+  "patient_age": "51",
+  "date": "2026-07-04",
+  "prescriber": "Dr. Manan Mukhopadhyay",
+  "mrn": "MRN178822",
+  "diagnosis": "Osteoarthritis knee",
+  "medications": [
+   {
+    "drug": "Clopidogrel",
+    "strength": "75 mg",
+    "frequency": "1-1-1",
+    "duration": "2 weeks"
+   }
+  ]
+ },
+ {
+  "patient_name": "Maanas Chakraborty",
+  "patient_age": "16 years",
+  "date": "2026-08-01",
+  "prescriber": "Dr. Aishani Dara",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Metformin",
+    "strength": "500 mg",
+    "frequency": "at bedtime",
+    "duration": "x 5 days"
+   },
+   {
+    "drug": "Acyclovir",
+    "strength": "400 mg",
+    "frequency": "@-8-1",
+    "duration": "x 10 days"
+   },
+   {
+    "drug": "Methotrexate",
+    "strength": "2.5 mg",
+    "frequency": "1-0-0",
+    "duration": "x 10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Pratyush Hora",
+  "patient_age": "11 years",
+  "date": "27-63-2026",
+  "prescriber": "Dr. Ubika Edwin",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Cefixime",
+    "strength": "40mg",
+    "frequency": "x 7 days",
+    "duration": "1 month"
+   },
+   {
+    "drug": "Alprazolam",
+    "strength": "6.5mg",
+    "frequency": "TDS",
+    "duration": "1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Reva Bajaj",
+  "patient_age": "6 years",
+  "date": "20-03-2026",
+  "prescriber": "Dr. Ria Atwal",
+  "mrn": "+910880563966",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Folic Acid",
+    "strength": "5 mg",
+    "frequency": "TDS x 7 days"
+   },
+   {
+    "drug": "Furosemide",
+    "strength": "40 mg",
+    "frequency": "BD x 10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Krisha Halder",
+  "patient_age": "69 years",
+  "date": "2025-07-05",
+  "prescriber": "Dr. Varsha Edwin",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Doxycycline",
+    "strength": "100 mg",
+    "frequency": "Once daily",
+    "duration": "5 days"
+   },
+   {
+    "drug": "Clopidogrel",
+    "strength": "75 mg",
+    "frequency": "Three times daily",
+    "duration": "5 days"
+   },
+   {
+    "drug": "Folic Acid",
+    "strength": "5 mg",
+    "frequency": "Before meals",
+    "duration": "10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Yashica Sane",
+  "patient_age": "83",
+  "date": "@9 Jun 2026",
+  "prescriber": "Dr. Gagan Deol",
+  "mrn": "MRN4@6942",
+  "diagnosis": "Bronchial asthma",
+  "medications": [
+   {
+    "drug": "Metronidazole",
+    "strength": "200 mg",
+    "frequency": "TDS",
+    "duration": "2 weeks"
+   }
+  ]
+ },
+ {
+  "patient_name": "Finn Sen",
+  "patient_age": "18 years",
+  "date": "2026-04-26",
+  "prescriber": "Dr. Radhika Sathe",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Rosuvastatin",
+    "strength": "10 mg",
+    "frequency": "6-8-1 x 5S days",
+    "duration": "5S days"
+   },
+   {
+    "drug": "Aspirin",
+    "strength": "75 mg",
+    "frequency": "@-0-1 x 1 month",
+    "duration": "1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Chatresh Zachariah",
+  "patient_age": "7 years",
+  "date": "04/07/2026",
+  "prescriber": "Dr. Chakradhar Dhillon",
+  "mrn": "",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Dexamethasone",
+    "strength": "0.5 mg",
+    "frequency": "x 3 days"
+   },
+   {
+    "drug": "Metronidazole",
+    "strength": "400 mg",
+    "frequency": "OD x 7 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Jagdish Grewal",
+  "patient_age": "76",
+  "date": "2026-09-21",
+  "prescriber": "Dr. Gayathri Gala",
+  "mrn": "MRN107272",
+  "diagnosis": "Osteoarthritis knee",
+  "medications": [
+   {
+    "drug": "Dexamethasone",
+    "strength": "0.5 mg",
+    "frequency": "BD",
+    "duration": "3 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Zashil Lad",
+  "patient_age": "78",
+  "date": "2026-11-17",
+  "prescriber": "Dr. Timothy Dyal",
+  "mrn": "MRN559900",
+  "diagnosis": "Hypothyroidism",
+  "medications": [
+   {
+    "drug": "Acyclovir",
+    "strength": "400 mg",
+    "frequency": "Twice daily",
+    "duration": "7 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Upasna Munshi",
+  "patient_age": "28yrs",
+  "date": "22 May 2026",
+  "prescriber": "Dr. Simon Chaudhari",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Acyclovir",
+    "strength": "800 mg",
+    "frequency": "x 3 days"
+   },
+   {
+    "drug": "Calcium Carbonate",
+    "strength": "500 mg",
+    "frequency": "x 5 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Nicholas Oza",
+  "patient_age": "2 years",
+  "date": "28 Oct 2026",
+  "prescriber": "Dr. Hardik Tank",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Domperidone",
+    "strength": "10 mg",
+    "frequency": "Once daily",
+    "duration": "x 10 days"
+   },
+   {
+    "drug": "Alprazolam",
+    "strength": "0.5 mg",
+    "frequency": "Once daily",
+    "duration": "x 10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Janani Srivastava",
+  "patient_age": "88",
+  "date": "2026-12-01",
+  "prescriber": "Dr. Parth Parsa",
+  "mrn": "MRN533985",
+  "diagnosis": "Urinary tract infection",
+  "medications": [
+   {
+    "drug": "Diclofenac",
+    "strength": "75 mg",
+    "frequency": "1-0-1",
+    "duration": "10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Advaith Kadakia",
+  "patient_age": "16 years",
+  "date": "11/62/2026",
+  "prescriber": "Dr. Yash Bhatt",
+  "mrn": "MH/93965",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Acyclovir",
+    "strength": "800 mg",
+    "frequency": "Once daily",
+    "duration": "x 7 days"
+   },
+   {
+    "drug": "Vitamin D3",
+    "strength": "60000 IU",
+    "frequency": "TS x 7 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Inaya Walia",
+  "patient_age": "28",
+  "date": "2026-09-10",
+  "prescriber": "Dr. Agastya Jain",
+  "mrn": "MRN163864",
+  "diagnosis": "Type 2 diabetes mellitus",
+  "medications": [
+   {
+    "drug": "Sitagliptin",
+    "strength": "100 mg",
+    "frequency": "Thrice daily",
+    "duration": "3 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Leena Ravel",
+  "patient_age": "12 years",
+  "date": "03/06/2026",
+  "prescriber": "Dr. Jairaj Loke",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Losartan",
+    "strength": "50 mg",
+    "frequency": "1-1-1 x 10 days"
+   },
+   {
+    "drug": "Pantoprazole",
+    "strength": "40 mg",
+    "frequency": "SOS x 3 days"
+   },
+   {
+    "drug": "Ibuprofen",
+    "strength": "400 mg",
+    "frequency": "SOS x 2 weeks"
+   }
+  ]
+ },
+ {
+  "patient_name": "Nicholas Dugar",
+  "patient_age": "13 years",
+  "date": "05/04/2025",
+  "prescriber": "Dr. Kala Kumer",
+  "mrn": "KA/11297",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Warfarin",
+    "strength": "5 mg",
+    "frequency": "x 3 days"
+   },
+   {
+    "drug": "Levetiracetam",
+    "strength": "500 mg",
+    "frequency": "OD x 1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Pushti Nayak",
+  "patient_age": "63 years",
+  "date": "2025-12-14",
+  "prescriber": "Dr. George Sood",
+  "mrn": "",
+  "diagnosis": "[{'drug': 'Metoprolol', 'strength': '25 mg', 'frequency': 'x 14 days'}, {'drug': 'Dexamethasone', 'strength': '0.5 mg', 'frequency': 'Thrice daily x 1 month'}]",
+  "medications": [
+   {
+    "drug": "Metoprolol",
+    "strength": "25 mg",
+    "frequency": "x 14 days"
+   },
+   {
+    "drug": "Dexamethasone",
+    "strength": "0.5 mg",
+    "frequency": "Thrice daily x 1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Mohammed Gera",
+  "patient_age": "50",
+  "date": "03-68-2025",
+  "prescriber": "Dr. Ekta Cherian",
+  "mrn": "MRN719746",
+  "diagnosis": "Urinary tract infection",
+  "medications": [
+   {
+    "drug": "Methotrexate",
+    "strength": "2.5 mg",
+    "frequency": "Twice daily",
+    "duration": "3 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Dalbir Mane",
+  "patient_age": "17yrs",
+  "date": "2026-01-06",
+  "prescriber": "Dr. Widisha Das",
+  "mrn": "",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Paracetamol",
+    "strength": "650 mg",
+    "frequency": "x 3 months",
+    "duration": ""
+   }
+  ]
+ },
+ {
+  "patient_name": "Bhavna Patla",
+  "patient_age": "88 years",
+  "date": "26 Aug 2025",
+  "prescriber": "Dr. Rushil Reddy",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Levetiracetam",
+    "strength": "500 mg",
+    "frequency": "x 3 months"
+   }
+  ]
+ },
+ {
+  "patient_name": "Dev Solanki",
+  "patient_age": "8 years",
+  "date": "17 Mar 2025",
+  "prescriber": "Dr. Warhi Sem",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Enalapril",
+    "strength": "2.5 mg",
+    "frequency": "x 5 days",
+    "duration": ""
+   },
+   {
+    "drug": "Amoxicillin",
+    "strength": "250 mg",
+    "frequency": "Thrice daily",
+    "duration": "x 3 days"
+   },
+   {
+    "drug": "Glimepiride",
+    "strength": "2 mg",
+    "frequency": "1-0-0",
+    "duration": "x 3 months"
+   }
+  ]
+ },
+ {
+  "patient_name": "Neel Sarma",
+  "patient_age": "47",
+  "date": "14 Nov 2025",
+  "prescriber": "Dr. Aarush Deo",
+  "mrn": "MRN452379",
+  "diagnosis": "Lower back pain",
+  "medications": [
+   {
+    "drug": "Hydrochlorothiazide",
+    "strength": "25 mg",
+    "frequency": "At bedtime",
+    "duration": "2 weeks"
+   }
+  ]
+ },
+ {
+  "patient_name": "Lajita Chanda",
+  "patient_age": "37 years",
+  "date": "2026-05-14",
+  "prescriber": "Dr. Abha Dada",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Doxycycline",
+    "strength": "100 mg",
+    "frequency": "x 3 days",
+    "duration": "1 day"
+   },
+   {
+    "drug": "Rosuvastatin",
+    "strength": "10 mg",
+    "frequency": "x 3 days",
+    "duration": "1 day"
+   },
+   {
+    "drug": "Albendazole",
+    "strength": "400 mg",
+    "frequency": "x 10 days",
+    "duration": "1 day"
+   }
+  ]
+ },
+ {
+  "patient_name": "Yahvi Bains",
+  "patient_age": "74 years",
+  "date": "30/10/2025",
+  "prescriber": "Dr. Arunima Thakkar",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Omeprazole",
+    "strength": "40 mg",
+    "frequency": "Thrice daily",
+    "duration": "x 14 days"
+   },
+   {
+    "drug": "Atenolol",
+    "strength": "50 mg",
+    "frequency": "0-0-1",
+    "duration": "x 3 months"
+   },
+   {
+    "drug": "Warfarin",
+    "strength": "2 mg",
+    "frequency": "Once daily",
+    "duration": "x 2 weeks"
+   }
+  ]
+ },
+ {
+  "patient_name": "Ishita Mohan",
+  "patient_age": "42 years",
+  "date": "27-11-2025",
+  "prescriber": "Dr. Ekani Kala",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Prednisolone",
+    "strength": "10 mg",
+    "frequency": "OD x 3 months",
+    "duration": ""
+   },
+   {
+    "drug": "Levothyroxine",
+    "strength": "50 mcg",
+    "frequency": "Twice daily x 3 days",
+    "duration": ""
+   }
+  ]
+ },
+ {
+  "patient_name": "Ikbal Grewal",
+  "patient_age": "69 years",
+  "date": "22/12/2025",
+  "prescriber": "Dr. Harini Nazareth",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Ranitidine",
+    "strength": "150 mg",
+    "frequency": "1-1-1 x 2 weeks",
+    "duration": ""
+   },
+   {
+    "drug": "Azithromycin",
+    "strength": "500 mg",
+    "frequency": "0-0-1 x 7 days",
+    "duration": ""
+   },
+   {
+    "drug": "Metformin",
+    "strength": "500 mg",
+    "frequency": "Twice daily x 3 months",
+    "duration": ""
+   }
+  ]
+ },
+ {
+  "patient_name": "PrishaSamra",
+  "patient_age": "62 yrs",
+  "date": "07 May 2025",
+  "prescriber": "Dr. Balhaar Ghose",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Omeprazole",
+    "strength": "40 mg",
+    "frequency": "x 1 month",
+    "duration": ""
+   },
+   {
+    "drug": "Prednisolone",
+    "strength": "10 mg",
+    "frequency": "Thrice daily",
+    "duration": "x 2 weeks"
+   },
+   {
+    "drug": "Sildenafil",
+    "strength": "50 mg",
+    "frequency": "SOS",
+    "duration": ""
+   }
+  ]
+ },
+ {
+  "patient_name": "Chaaya Chaudhari",
+  "patient_age": "64 years",
+  "date": "2025-05-13",
+  "prescriber": "Dr. Samuel Bahri",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Dexamethasone",
+    "strength": "4 mg",
+    "frequency": "OD x 2 weeks"
+   },
+   {
+    "drug": "Fluconazole",
+    "strength": "150 mg",
+    "frequency": "Thrice daily x 1 month"
+   }
+  ]
+ },
+ {
+  "patient_name": "Jack Narula",
+  "patient_age": "24 years",
+  "date": "15-10-2025",
+  "prescriber": "Dr. Janani Aurora",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Hydroxychloroquine",
+    "strength": "200 mg",
+    "frequency": "Once daily",
+    "duration": "x 10 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Abha Sarraf",
+  "patient_age": "28 years",
+  "date": "08/12/2026",
+  "prescriber": "Dr. Lila Dutta",
+  "mrn": "",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Cetirizine",
+    "strength": "10 mg",
+    "frequency": "x 2 weeks",
+    "duration": ""
+   }
+  ]
+ },
+ {
+  "patient_name": "Ishaan Prabhu",
+  "patient_age": "LI yrs",
+  "date": "2025-07-22",
+  "prescriber": "Dr. Yashvi Wable",
+  "mrn": "KA/72945",
+  "diagnosis": "",
+  "medications": [
+   {
+    "drug": "Hydroxychloroquine",
+    "strength": "200 mg",
+    "frequency": "BD x 2 weeks"
+   },
+   {
+    "drug": "Enalapril",
+    "strength": "5 mg",
+    "frequency": "1-0-0 x 2 weeks"
+   },
+   {
+    "drug": "Gabapentin",
+    "strength": "100 mg",
+    "frequency": "TDS x 7 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Neelima Aggarwal",
+  "patient_age": "8 years",
+  "date": "13 Apr 2025",
+  "prescriber": "Dr. Arvin Patel",
+  "mrn": "",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Aceclofenac",
+    "strength": "100 mg",
+    "frequency": "Once daily",
+    "duration": "x 7 days"
+   },
+   {
+    "drug": "Pantoprazole",
+    "strength": "2 mg",
+    "frequency": "Thrice daily",
+    "duration": "x 2 weeks"
+   },
+   {
+    "drug": "Vitamin D3",
+    "strength": "60 eIU",
+    "frequency": "Twice daily",
+    "duration": "x 3 days"
+   }
+  ]
+ },
+ {
+  "patient_name": "Quincy Kuruvilla",
+  "patient_age": "83 yrs",
+  "date": "31-08-2026",
+  "prescriber": "Dr. Oscar Bir",
+  "mrn": "DL/91950",
+  "diagnosis": "[]",
+  "medications": [
+   {
+    "drug": "Doxycycline",
+    "strength": "100 mg",
+    "frequency": "Twice daily",
+    "duration": "14 days"
+   },
+   {
+    "drug": "Albendazole",
+    "strength": "400 mg",
+    "frequency": "SOS",
+    "duration": "10 days"
+   }
+  ]
+ }
+]
