@@ -77,7 +77,7 @@ def easyocr_ocr(img: np.ndarray) -> list[list[dict]]:
     for y, x, t, c in items:
         if last_y is not None and abs(y - last_y) > 18:
             lines.append(sorted(cur, key=lambda w: w["x"])); cur = []
-        cur += [{"text": w, "conf": float(c), "x": x} for w in t.split()]
+        cur += [{"text": w, "conf": float(c), "x": float(x)} for w in t.split()]
         last_y = y
     if cur:
         lines.append(sorted(cur, key=lambda w: w["x"]))
