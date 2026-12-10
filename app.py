@@ -7,7 +7,7 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 from ocr import ocr  # noqa: E402
-from pipeline import ner_extract, with_rag  # noqa: E402
+from pipeline import ner_extract, validate, with_rag  # noqa: E402
 
 st.set_page_config(page_title="MedDoc Extract", layout="wide")
 st.title("MedDoc Extract")
@@ -27,7 +27,7 @@ elif pick:
 
 if path:
     left, right = st.columns(2)
-    left.image(path, use_container_width=True)
+    left.image(path, width="stretch")
     with st.spinner("Reading the document…"):
         o = ocr(path, engine)
         words = [w["text"] for ln in o["lines"] for w in ln]
@@ -35,8 +35,10 @@ if path:
     right.metric("Mean OCR confidence", f"{o['mean_conf']:.0%}")
     right.subheader("Extracted fields")
     right.json(result)
-    for m in result.get("medications", []):
-        if m.get("drug") and not m.get("strength_verified"):
-            right.warning(f"{m['drug']} {m.get('strength', '')}: strength not in the reference. Route to a human reviewer.")
+    flags = validate(result)
+    if flags:
+        right.warning("Needs human review: " + ", ".join(flags))
+    else:
+        right.success("All validation checks passed: straight-through processing.")
     with right.expander("OCR text"):
         st.text(o["text"])
