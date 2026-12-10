@@ -1,0 +1,61 @@
+drug,drug_class,common_strengths,forms,typical_use
+Amoxicillin,Penicillin antibiotic,250 mg;500 mg,Capsule;Syrup,Bacterial infections of ear nose throat chest and urinary tract
+Azithromycin,Macrolide antibiotic,250 mg;500 mg,Tablet;Syrup,Respiratory and skin infections
+Ciprofloxacin,Fluoroquinolone antibiotic,250 mg;500 mg,Tablet,Urinary tract and gut infections
+Cefixime,Cephalosporin antibiotic,200 mg;400 mg,Tablet,Typhoid and urinary tract infections
+Doxycycline,Tetracycline antibiotic,100 mg,Capsule,Respiratory infections acne and malaria prevention
+Metronidazole,Nitroimidazole antibiotic,200 mg;400 mg,Tablet,Anaerobic and protozoal infections
+Paracetamol,Analgesic antipyretic,500 mg;650 mg,Tablet;Syrup,Fever and mild pain
+Ibuprofen,NSAID,200 mg;400 mg,Tablet,Pain inflammation and fever
+Diclofenac,NSAID,50 mg;75 mg,Tablet,Joint pain and inflammation
+Aceclofenac,NSAID,100 mg,Tablet,Osteoarthritis and back pain
+Tramadol,Opioid analgesic,50 mg,Capsule,Moderate to severe pain
+Metformin,Biguanide antidiabetic,500 mg;850 mg;1000 mg,Tablet,Type 2 diabetes
+Glimepiride,Sulfonylurea antidiabetic,1 mg;2 mg,Tablet,Type 2 diabetes
+Sitagliptin,DPP-4 inhibitor,50 mg;100 mg,Tablet,Type 2 diabetes
+Insulin Glargine,Long-acting insulin,100 IU/mL,Injection,Type 1 and type 2 diabetes
+Amlodipine,Calcium channel blocker,2.5 mg;5 mg;10 mg,Tablet,Hypertension and angina
+Telmisartan,Angiotensin receptor blocker,20 mg;40 mg;80 mg,Tablet,Hypertension
+Losartan,Angiotensin receptor blocker,25 mg;50 mg,Tablet,Hypertension and diabetic kidney disease
+Atenolol,Beta blocker,25 mg;50 mg,Tablet,Hypertension and angina
+Metoprolol,Beta blocker,25 mg;50 mg,Tablet,Hypertension heart failure and arrhythmia
+Enalapril,ACE inhibitor,2.5 mg;5 mg,Tablet,Hypertension and heart failure
+Furosemide,Loop diuretic,20 mg;40 mg,Tablet,Oedema and heart failure
+Hydrochlorothiazide,Thiazide diuretic,12.5 mg;25 mg,Tablet,Hypertension
+Atorvastatin,Statin,10 mg;20 mg;40 mg,Tablet,High cholesterol and cardiovascular risk
+Rosuvastatin,Statin,5 mg;10 mg;20 mg,Tablet,High cholesterol
+Clopidogrel,Antiplatelet,75 mg,Tablet,Prevention of heart attack and stroke
+Aspirin,Antiplatelet NSAID,75 mg;150 mg,Tablet,Prevention of heart attack and stroke
+Warfarin,Anticoagulant,1 mg;2 mg;5 mg,Tablet,Prevention of blood clots
+Omeprazole,Proton pump inhibitor,20 mg;40 mg,Capsule,Acid reflux and ulcers
+Pantoprazole,Proton pump inhibitor,20 mg;40 mg,Tablet,Acid reflux and ulcers
+Ranitidine,H2 blocker,150 mg,Tablet,Acidity and ulcers
+Ondansetron,Antiemetic,4 mg;8 mg,Tablet,Nausea and vomiting
+Domperidone,Antiemetic prokinetic,10 mg,Tablet,Nausea and bloating
+Cetirizine,Antihistamine,10 mg,Tablet,Allergy and hay fever
+Levocetirizine,Antihistamine,5 mg,Tablet,Allergic rhinitis and urticaria
+Fexofenadine,Antihistamine,120 mg;180 mg,Tablet,Allergic rhinitis
+Montelukast,Leukotriene antagonist,10 mg,Tablet,Asthma and allergic rhinitis
+Salbutamol,Bronchodilator,100 mcg;2 mg,Inhaler;Tablet,Asthma and bronchospasm
+Budesonide,Inhaled corticosteroid,200 mcg,Inhaler,Asthma control
+Prednisolone,Corticosteroid,5 mg;10 mg;20 mg,Tablet,Inflammation and allergic conditions
+Levothyroxine,Thyroid hormone,25 mcg;50 mcg;100 mcg,Tablet,Hypothyroidism
+Sertraline,SSRI antidepressant,50 mg;100 mg,Tablet,Depression and anxiety
+Escitalopram,SSRI antidepressant,5 mg;10 mg,Tablet,Depression and anxiety
+Alprazolam,Benzodiazepine,0.25 mg;0.5 mg,Tablet,Anxiety
+Gabapentin,Anticonvulsant,100 mg;300 mg,Capsule,Nerve pain and seizures
+Pregabalin,Anticonvulsant,75 mg;150 mg,Capsule,Nerve pain
+Levetiracetam,Anticonvulsant,500 mg,Tablet,Epilepsy
+Vitamin D3,Vitamin supplement,60000 IU,Capsule,Vitamin D deficiency
+Folic Acid,Vitamin supplement,5 mg,Tablet,Anaemia and pregnancy
+Ferrous Sulfate,Iron supplement,200 mg,Tablet,Iron deficiency anaemia
+Calcium Carbonate,Mineral supplement,500 mg,Tablet,Calcium deficiency and osteoporosis
+Fluconazole,Antifungal,150 mg,Tablet,Fungal infections
+Acyclovir,Antiviral,400 mg;800 mg,Tablet,Herpes and shingles
+Oseltamivir,Antiviral,75 mg,Capsule,Influenza
+Albendazole,Anthelmintic,400 mg,Tablet,Worm infections
+Hydroxychloroquine,Antimalarial DMARD,200 mg,Tablet,Rheumatoid arthritis and lupus
+Methotrexate,DMARD,2.5 mg,Tablet,Rheumatoid arthritis and psoriasis
+Tamsulosin,Alpha blocker,0.4 mg,Capsule,Enlarged prostate
+Sildenafil,PDE5 inhibitor,50 mg,Tablet,Erectile dysfunction and pulmonary hypertension
+Dexamethasone,Corticosteroid,0.5 mg;4 mg,Tablet;Injection,Severe inflammation and allergy

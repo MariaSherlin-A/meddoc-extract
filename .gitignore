@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+models/ckpt/
+models/ner/
+models/drug_faiss/
+*.pyc
+data/docs/
+data/ocr_easyocr.jsonl
+reports/preview_*.png
+reports/pre0.png
+reports/llm_eval.log
