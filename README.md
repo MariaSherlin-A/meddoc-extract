@@ -48,7 +48,7 @@ Real prescriptions and clinical forms contain protected health information (PHI)
 
 ## Labelling
 
-Labels are produced by projecting each document's ground-truth values onto the OCR words with fuzzy matching (BIO tags), so the model trains on the *noisy* OCR text it will see in production. The projection finds 97.9% of fields. `reports/label_review_sample.csv` holds a 30-document sample (372 spans) for manual checking against the images.
+Labels are produced by projecting each document's ground-truth values onto the OCR words with fuzzy matching (BIO tags), so the model trains on the *noisy* OCR text it will see in production. The projection finds 97.9% of fields. `reports/label_review_sample.csv` holds a 30-document sample (372 spans) checked by hand against the images: **362 correct (97.3%)**. 9 of the 10 errors are one systematic bug (when the prescriber's name sits on the header line, the span also captures the trailing comma) and 1 is a truncated name; 4 fields on the page got no label, and 5 correct spans carry OCR typos (noted in the file).
 
 Split: documents 0–209 train, 210–239 validation, 240–299 held-out test.
 
