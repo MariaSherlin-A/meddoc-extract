@@ -1,0 +1,32 @@
+{
+  "docs": 90,
+  "error_docs": 30,
+  "features": [
+    "ocr_mean_conf",
+    "ocr_min_word_conf",
+    "low_conf_words",
+    "ner_min_conf",
+    "ner_mean_conf",
+    "n_flags",
+    "n_meds",
+    "missing_fields",
+    "unverified_strengths",
+    "ungrounded_values",
+    "n_words"
+  ],
+  "cv": {
+    "logistic_regression": {
+      "roc_auc": 0.839,
+      "avg_precision": 0.844,
+      "recall_at_0.5": 0.7,
+      "precision_at_0.5": 0.724
+    },
+    "random_forest": {
+      "roc_auc": 0.859,
+      "avg_precision": 0.832,
+      "recall_at_0.5": 0.767,
+      "precision_at_0.5": 0.742
+    }
+  },
+  "chosen": "random_forest"
+}
