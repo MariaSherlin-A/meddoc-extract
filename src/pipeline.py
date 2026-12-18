@@ -36,6 +36,24 @@ def ner_extract(words: list[str]) -> dict:
     return assemble(spans_from_tags(words, ner_tags(words)))
 
 
+def ner_extract_with_conf(words: list[str]) -> tuple[dict, dict]:
+    """Like ner_extract, plus the model's softmax confidence on the tokens it tagged as entities."""
+    tok, model = _ner()
+    enc = tok(words, is_split_into_words=True, truncation=True, max_length=512, return_tensors="pt")
+    with torch.no_grad():
+        probs = model(**enc).logits.softmax(-1)[0]
+    best, ids = probs.max(-1)
+    tags, conf, seen = ["O"] * len(words), [], set()
+    for pos, wid in enumerate(enc.word_ids(0)):
+        if wid is not None and wid not in seen:
+            seen.add(wid)
+            tags[wid] = model.config.id2label[ids[pos].item()]
+            if tags[wid] != "O":
+                conf.append(best[pos].item())
+    stats = {"ner_min_conf": min(conf, default=0.0), "ner_mean_conf": sum(conf) / len(conf) if conf else 0.0}
+    return assemble(spans_from_tags(words, tags)), stats
+
+
 def with_rag(pred: dict) -> dict:
     """Snap OCR-garbled drug names to the reference and flag unusual strengths."""
     from rag import normalise_drug, strength_is_known
