@@ -19,3 +19,9 @@ langchain-huggingface
 faiss-cpu
 sentence-transformers
 streamlit
+langgraph
+fastapi
+uvicorn
+python-multipart
+httpx
+pytest
