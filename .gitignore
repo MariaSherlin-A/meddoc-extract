@@ -9,3 +9,5 @@ data/ocr_easyocr.jsonl
 reports/preview_*.png
 reports/pre0.png
 reports/llm_eval.log
+reports/agent_llm_cache.json
+reports/agent_eval.log
